@@ -4,6 +4,7 @@ const paths = {
   user: "M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8Zm-7 8c1-4 4-5 7-5s6 1 7 5",
   menu: "M4 7h16M4 12h16M4 17h16",
   close: "m6 6 12 12M18 6 6 18",
+  chevron: "m6 9 6 6 6-6",
   plus: "M12 5v14M5 12h14",
   minus: "M5 12h14",
   trash: "M4 7h16M9 7V4h6v3m-9 0 1 13h10l1-13",

@@ -1,6 +1,8 @@
 import Link from "next/link";
 import { Icon, type IconName } from "@/components/ui/icon";
 import { cn } from "@/lib/cn";
+import { JsonLd } from "@/components/seo/json-ld";
+import { breadcrumbData } from "@/lib/structured-data";
 
 export function Breadcrumbs({ items }: { items: Array<{ label: string; href?: string }> }) {
   return (
@@ -21,6 +23,7 @@ export function Breadcrumbs({ items }: { items: Array<{ label: string; href?: st
           </li>
         ))}
       </ol>
+      <JsonLd data={breadcrumbData(items)} />
     </nav>
   );
 }
